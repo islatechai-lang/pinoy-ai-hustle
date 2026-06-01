@@ -809,9 +809,6 @@ export default function Home() {
                 <a href={fbLink} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ width: "100%" }}>
                   {t("messengerCta")}
                 </a>
-                <button className="btn-secondary" style={{ width: "100%" }} onClick={() => setWaitlistJoined(false)}>
-                  Back to Page
-                </button>
               </div>
             </div>
           )}
