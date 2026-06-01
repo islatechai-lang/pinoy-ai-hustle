@@ -228,7 +228,7 @@ export default function Home() {
   };
 
   // FB Redirect link
-  const fbLink = "https://m.me/dyncarl.delacruz"; 
+  const fbLink = "https://www.facebook.com/Fanams123";
 
   if (loading) {
     return (
@@ -425,13 +425,7 @@ export default function Home() {
           background: "rgba(7, 7, 11, 0.8)"
         }}>
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <span style={{ 
-              backgroundColor: "var(--primary)", 
-              width: "10px", 
-              height: "24px", 
-              borderRadius: "4px",
-              boxShadow: "0 0 10px var(--primary)" 
-            }}></span>
+            <img src="/logo.jpg" alt="PINOY AI HUSTLE Logo" style={{ width: "32px", height: "32px", borderRadius: "6px" }} />
             <span style={{ fontFamily: "var(--font-display)", fontWeight: "800", fontSize: "1.3rem" }}>
               PINOY AI HUSTLE
             </span>
@@ -681,13 +675,7 @@ export default function Home() {
         borderBottom: "1px solid rgba(255,255,255,0.05)" 
       }}>
         <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-          <span style={{ 
-            backgroundColor: "var(--primary)", 
-            width: "10px", 
-            height: "24px", 
-            borderRadius: "4px",
-            boxShadow: "0 0 10px var(--primary)" 
-          }}></span>
+          <img src="/logo.jpg" alt="PINOY AI HUSTLE Logo" style={{ width: "32px", height: "32px", borderRadius: "6px" }} />
           <span style={{ fontFamily: "var(--font-display)", fontWeight: "800", fontSize: "1.4rem", letterSpacing: "-0.5px" }}>
             PINOY AI HUSTLE
           </span>
