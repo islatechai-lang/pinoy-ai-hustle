@@ -67,6 +67,14 @@ export default function Home() {
     return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);
 
+  // Check if user already joined waitlist from localStorage
+  useEffect(() => {
+    const joined = localStorage.getItem("waitlistJoined");
+    if (joined === "true") {
+      setWaitlistJoined(true);
+    }
+  }, []);
+
   // Listen to Auth State
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, async (currentUser) => {
@@ -159,6 +167,7 @@ export default function Home() {
       });
 
       setWaitlistJoined(true);
+      localStorage.setItem("waitlistJoined", "true");
       setWaitlistName("");
       setWaitlistEmail("");
       setWaitlistFb("");
